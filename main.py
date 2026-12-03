@@ -21,8 +21,8 @@ def run_day(day: int, args: ap.Namespace) -> Tuple[int, int]:
     if os.path.exists("output.txt"):
         os.remove("output.txt")
 
-        if args.debug:
-            [print(l) for l in lines[:-1]]
+    if args.debug:
+        [print(l) for l in lines[:-1]]
 
     return (results[0], results[1])
 
